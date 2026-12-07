@@ -1,0 +1,11 @@
+[project]
+name = "data-collector"
+version = "0.1.0"
+description = "API Data Collector with SQLite and Streamlit"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "pandas",
+    "streamlit",
+]
